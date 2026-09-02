@@ -42,6 +42,8 @@ jobs:
           git config --global user.email "actions@github.com"
 
       - name: Deploy with Mike
+        env:
+          PATH: .venv/bin:${{ env.PATH }}
         run: |
-          mike deploy --push --update-aliases 2026.2 latest
+          mike deploy --push --update-aliases 2026.3 latest
           mike set-default --push latest
