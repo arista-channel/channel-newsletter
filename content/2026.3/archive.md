@@ -4,38 +4,46 @@ Welcome to the Arista Channel Newsletter archive. Browse all past editions of ou
 
 ## 📚 2026 Editions
 
-### Q1 2026 - March (Current Issue)
-**Published**: March 11, 2026  
+### Q3 2026 - September (Current Issue)
+**Published**: September 2026  
 **Status**: ✅ Current Issue  
 **Highlights**:
-- Strategic partnerships with Palo Alto Networks
-- AI infrastructure leadership announcements
-- Scale-up Ethernet innovation
-- Comprehensive workgroup updates
+- VeloCloud SD-WAN integrated Edge Threat Management
+- High-density optics and 12.8T XPO architecture
+- Arista Cloud First Advantage and NetDL data foundations
+- Ask AVA agentic NetOps and IP media fabric monitoring
+- Forrester Wave Leader — Data Center Network Solutions Q3 2026
 
-[📖 Read Q1 2026 Issue](index.md)
+[📖 Read Q3 2026 Issue](index.md)
+
+---
+
+### Q2 2026 - June (Archived)
+**Published**: June 2026  
+**Status**: 📚 Archived  
+**Highlights**:
+- DANZ Monitoring Fabric and Wireshark integration
+- IP Broadcast and ST 2110 media networking
+- CloudVision unified hierarchy and Studio orchestration
+- AI Fabrics scale-up and scale-out architectures
+
+[📖 Read Q2 2026 Issue](/channel-newsletter/2026.2/)
+
+---
+
+### Q1 2026 - March (Archived)
+**Published**: March 2026  
+**Status**: 📚 Archived  
+**Highlights**:
+- AI Data Center Networking and Scale-Up Ethernet
+- Industrial-Grade Ruggedized Switching (710HXP)
+- 800G R4 Portfolio announcement
+
+[📖 Read Q1 2026 Issue](/channel-newsletter/2026.1/)
 
 ---
 
 ## 📅 Upcoming Editions
-
-### Q2 2026 - June
-**Scheduled**: 2nd week of June 2026  
-**Status**: 📝 In Planning  
-**Expected Topics**:
-- Q2 product releases
-- Summer training events
-- Mid-year partner program updates
-- Industry trends analysis
-
-### Q3 2026 - September
-**Scheduled**: 2nd week of September 2026  
-**Status**: 📝 Planned  
-**Expected Topics**:
-- Q3 product updates
-- Fall conference previews
-- Partner success stories
-- Technology roadmap updates
 
 ### Q4 2026 - December
 **Scheduled**: 2nd week of December 2026  
@@ -52,7 +60,7 @@ Welcome to the Arista Channel Newsletter archive. Browse all past editions of ou
 
 | Metric | Value |
 |--------|-------|
-| **Total Issues Published** | 1 |
+| **Total Issues Published** | 3 |
 | **Publishing Frequency** | Quarterly (every 3 months) |
 | **Archive Format** | Permanent, version-controlled |
 | **Search Capability** | Full-text search enabled |
@@ -64,11 +72,11 @@ Welcome to the Arista Channel Newsletter archive. Browse all past editions of ou
 Use the search function (top of page) to find specific topics, products, or partners across all newsletter editions.
 
 **Popular Search Terms**:
-- AI networking
-- Product updates
-- Partner success
+- VeloCloud SD-WAN
+- Optics and XPO
+- Ask AVA
+- IP media fabric
 - Training events
-- Security solutions
 
 ---
 
@@ -114,7 +122,7 @@ Stay informed about new editions:
 
 ## 📞 Contact
 
-**Newsletter Team**
+**Newsletter Team**  
 Email: [cse-newsletter@arista.com](mailto:cse-newsletter@arista.com)
 
 **Partner Support**  
@@ -124,4 +132,3 @@ Portal: [partners.arista.com](https://partners.arista.com)
 ---
 
 *Thank you for being a valued member of the Arista channel community!*
-

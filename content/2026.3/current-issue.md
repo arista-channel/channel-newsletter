@@ -9,9 +9,9 @@
 
 ## 📰 Current Issue Overview
 
-**Issue**: Q1 2026 (March)  
+**Issue**: Q3 2026 (September)  
 **Publication Status**: Live  
-**Release Date**: March 11, 2026 (2nd week)  
+**Release Date**: September 2026 (2nd week)  
 **Version**: Latest  
 **Publishing Frequency**: Quarterly (every 3 months)
 
@@ -20,16 +20,17 @@
 ## 🎯 This Quarter's Focus
 
 ### Key Highlights
-- **Strategic Partnerships**: Arista and Palo Alto Networks AI security collaboration
-- **AI Infrastructure**: New platforms delivering breakthrough performance  
-- **Scale-Up Ethernet**: Revolutionary architecture for AI clusters
-- **Partner Success**: Featured success stories and achievements
-- **Upcoming Events**: AI networking forums and hands-on training
+- **VeloCloud ETM**: Integrated edge threat management on the SD-WAN appliance
+- **Optics & XPO**: High-density 12.8T pluggable optics for AI fabrics
+- **Cloud First / NetDL**: Data-driven networking and AI-ready foundations
+- **Ask AVA**: Agentic NetOps assistant in CloudVision
+- **IP Media Fabric**: Monitoring ecosystem for broadcast workloads
+- **Industry Spotlight**: Forrester Wave Leader — Data Center Network Solutions Q3 2026
 
 ### Content Sections
-- ✅ **Product Updates** - Comprehensive workgroup releases and feature announcements
-- ✅ **Industry Spotlight** - Major Arista news stories with market analysis
-- ✅ **Upcoming Events** - Q1-Q2 training and forums
+- ✅ **Product Updates** - 6 technical deep-dive articles
+- ✅ **Industry Spotlight** - Forrester Wave recognition
+- ✅ **Upcoming Events** - ChannelsNOW Tech Forum and training sessions
 - ✅ **Contact Information** - Newsletter team and partner support
 
 ---
@@ -39,9 +40,9 @@
 | Metric | Value |
 |--------|-------|
 | **Total Sections** | 5 main sections |
-| **External Links** | 3 blog articles (new tab) |
-| **Upcoming Events** | 4 training sessions |
-| **Workgroup Updates** | 10 product categories |
+| **Technical Articles** | 6 deep-dive articles |
+| **Industry News** | Forrester Wave Q3 2026 |
+| **Upcoming Events** | ChannelsNOW and ongoing training |
 | **Publishing Frequency** | Quarterly (every 3 months) |
 
 ---
@@ -49,7 +50,7 @@
 ## 🔗 Quick Navigation
 
 ### Direct Links
-- [📖 Read Full Issue](index.md) - Complete Q1 2026 newsletter
+- [📖 Read Full Issue](index.md) - Complete Q3 2026 newsletter
 - [📋 About Newsletter](about.md) - Mission and audience information
 - [📚 Archive](archive.md) - Previous newsletter editions
 
@@ -62,17 +63,18 @@
 
 ## 📅 Publication Timeline
 
-### Q1 2026 Issue (March)
-- **Content Creation**: March 1-8, 2026
-- **Review & Approval**: March 9-10, 2026  
-- **Publication Date**: March 11, 2026 (2nd week)
+### Q3 2026 Issue (September)
+- **Content Creation**: September 2026
+- **Review & Approval**: September 2026
+- **Publication Date**: September 2026 (2nd week)
 - **Distribution**: Email notifications sent
-- **Archive Status**: Permanently archived as Mar.2026
+- **Archive Status**: Permanently archived as 2026.3
 
 ### Next Issue Preview
-- **Q2 2026 (June)**: Scheduled for 2nd week of June 2026
-- **Focus Areas**: Q2 product releases, partner program updates, summer events
-- **Content Deadline**: June 8, 2026
+- **Q4 2026 (December)**: Scheduled for 2nd week of December 2026
+- **Version**: 2026.4
+- **Focus Areas**: Q4 product releases, year-end review, partner program updates
+- **Content Deadline**: December 2026
 
 ---
 
@@ -81,72 +83,40 @@
 | Quarter | Month | Release Week | Status |
 |---------|-------|--------------|--------|
 | Q1 2026 | March | 2nd week | ✅ Published |
-| Q2 2026 | June | 2nd week | 📝 Planned |
-| Q3 2026 | September | 2nd week | 📝 Planned |
+| Q2 2026 | June | 2nd week | ✅ Published |
+| Q3 2026 | September | 2nd week | ✅ Published |
 | Q4 2026 | December | 2nd week | 📝 Planned |
 
 ---
 
-## 🎯 Reader Engagement
+## 🎯 Featured Technical Content
 
-### Feedback Received
-- Positive response to quarterly format
-- Request for more technical deep-dive content
-- Regional event coverage expansion
-- Mobile-friendly format improvements
+### Article 1: VeloCloud ETM
+**Focus**: Integrated Edge Threat Management on the SD-WAN edge  
+**Key Topics**: Branch security consolidation, IDS/IPS, URL/DNS filtering
 
-### Upcoming Improvements
-- Enhanced mobile responsiveness
-- Interactive content elements
-- Video integration capabilities
-- Personalized content recommendations
+### Article 2: Optics Breakdown
+**Focus**: Modern optic naming and use cases  
+**Key Topics**: LPO, 1600G optics, XPO positioning
 
----
+### Article 3: High-Density XPO
+**Focus**: 12.8T XPO architecture for AI clusters  
+**Key Topics**: Bandwidth density, thermal management, AI fabric scaling
 
-## 📈 Performance Metrics
+### Article 4: Cloud First Advantage
+**Focus**: NetDL and data-driven cloud networking  
+**Key Topics**: SysDB, state streaming, AVA and AI-ready data
 
-### Engagement Stats
-- **Newsletter Views**: Tracking via GitHub Pages analytics
-- **Link Clicks**: External blog article engagement
-- **Partner Portal Visits**: Referral traffic monitoring
-- **Event Registrations**: Training session sign-ups
+### Article 5: Ask AVA
+**Focus**: Agentic NetOps in CloudVision  
+**Key Topics**: Natural language operations, diagnostics, automation
 
-### Distribution Reach
-- **Channel Partners**: Direct email distribution
-- **End Customers**: Partner forwarding and web access
-- **Geographic Coverage**: Global Arista partner network
-- **Archive Access**: Historical issue browsing
-
----
-
-## 🔧 Technical Details
-
-### Platform Information
-- **Hosting**: GitHub Pages with Mike versioning
-- **Format**: Markdown with Material for MkDocs theme
-- **Version Control**: Git-based content management
-- **Deployment**: Automated via deployment scripts
-
-### Accessibility Features
-- **Mobile Responsive**: Optimized for all device sizes
-- **Search Enabled**: Full-text search across all issues
-- **Print Friendly**: Clean printing layout
-- **Screen Reader**: Semantic HTML structure
-
----
-
-## 🎉 Inaugural Quarterly Edition
-
-This is our **first quarterly newsletter**, transitioning from monthly to a more comprehensive quarterly format. Each edition will provide:
-
-- **Deeper Analysis**: More in-depth coverage of trends and technologies
-- **Comprehensive Updates**: Complete quarterly product and service updates
-- **Strategic Planning**: Quarterly roadmap and planning insights
-- **Enhanced Content**: Richer multimedia and interactive elements
+### Article 6: IP Media Fabric
+**Focus**: Media monitoring ecosystem  
+**Key Topics**: Multicast visibility, ST 2110, broadcast fabric operations
 
 ---
 
 *This current issue page is automatically updated with each newsletter publication. For the latest information, visit the main newsletter at [index.md](index.md).*
 
 **Questions about this issue?** Contact us at [cse-newsletter@arista.com](mailto:cse-newsletter@arista.com)
-

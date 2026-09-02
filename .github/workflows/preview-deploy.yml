@@ -1,0 +1,64 @@
+name: Deploy Preview
+
+# Publishes the edition in mkdocs.preview.yml to GitHub Pages at /dev/
+# without changing the production /latest/ alias.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'content/*'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install UV
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.cargo/bin" >> $GITHUB_PATH
+
+      - name: Set up UV environment
+        run: |
+          uv venv .venv
+          echo "VIRTUAL_ENV=.venv" >> $GITHUB_ENV
+          echo "PATH=.venv/bin:$PATH" >> $GITHUB_ENV
+
+      - name: Install dependencies
+        run: uv pip install -r requirements.txt
+
+      - name: Configure Git
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "actions@github.com"
+
+      - name: Verify preview build
+        run: mkdocs build -f mkdocs.preview.yml
+
+      - name: Deploy preview with Mike
+        env:
+          PATH: .venv/bin:${{ env.PATH }}
+        run: |
+          VERSION="$(grep '^docs_dir:' mkdocs.preview.yml | awk '{print $2}' | xargs basename)"
+          echo "Deploying edition ${VERSION} to /dev/ and /${VERSION}/"
+          mike deploy --push --config-file mkdocs.preview.yml --update-aliases "${VERSION}" dev
+
+      - name: Preview URL
+        run: |
+          echo "Team preview: https://arista-channel.github.io/channel-newsletter/dev/"

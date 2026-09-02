@@ -1,16 +1,19 @@
 # Local preview config — points at the edition you're actively editing.
+# Online team preview uses mkdocs.preview.yml → /dev/ on GitHub Pages.
 # Production deploy still uses mkdocs.yml (content/2026.1 until published).
 #
 # Theme parity: keep theme, nav, plugins, and extensions identical to mkdocs.yml.
 # Do NOT add staging-only UI (e.g. burger-nav.css, navigation.sections, Article References nav).
 # Only docs_dir may differ from mkdocs.yml.
 site_name: Engineers' Exchange
-site_url: https://arista-channel.github.io/channel-newsletter/
+# Local preview only — production uses mkdocs.yml (GitHub Pages URL with /channel-newsletter/ path)
+site_url: http://127.0.0.1:8001/
 site_description: Engineers sharing with engineers - Quarterly technical newsletter for Arista channel partners
 site_author: Miguel Balagot
 
 theme:
   name: material
+  custom_dir: docs/overrides
   logo: assets/logo.png
   favicon: assets/logo.png
   palette:
@@ -27,7 +30,7 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
 
-docs_dir: content/2026.2
+docs_dir: content/2026.3
 
 nav:
   - Home: index.md
@@ -36,6 +39,7 @@ nav:
   - About: about.md
 
 markdown_extensions:
+  - footnotes
   - attr_list
   - md_in_html
 
@@ -45,16 +49,10 @@ plugins:
       minify_html: true
 
 extra:
+  generator: false
   version:
     provider: mike
     default: latest
-  social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/arista-channel/channel-newsletter
-    - icon: fontawesome/solid/envelope
-      link: mailto:mbalagot@arista.com
-
-copyright: Copyright &copy; 2024-2026 Arista Networks. All rights reserved.
 
 # Served via: mkdocs serve -f mkdocs.dev.yml -a 127.0.0.1:8001
 # Change docs_dir above when switching to a different edition folder.
