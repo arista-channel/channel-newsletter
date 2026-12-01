@@ -1,9 +1,15 @@
 [
   {
+    "version": "2026.4",
+    "title": "2026.4",
+    "aliases": [
+      "dev"
+    ]
+  },
+  {
     "version": "2026.3",
     "title": "2026.3",
     "aliases": [
-      "dev",
       "latest"
     ]
   },
