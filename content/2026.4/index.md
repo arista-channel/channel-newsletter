@@ -106,7 +106,7 @@ One of my favorite tools on [Arista.com](https://www.arista.com) is the "[Suppor
 
 ### 6️⃣ Orchestration, Timing and Visibility for the IP Media Network
 
-**✍️ Authors:** Paul Mancuso
+**✍️ Authors:** Ryan Morris and Paul Mancuso
 
 **Overview**
 

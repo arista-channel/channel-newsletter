@@ -28,7 +28,7 @@ Next is a lot more granular. This is the Product Model Selection from here you c
 
 Is this tool only available to partners? No. Am I able to give this to customers to have them search through for features and requirements they might have? Yes. Why cover this topic in a newsletter? To be transparent, a big portion of the reason comes from new field updates. In a world of new higher bandwidth switches, new campus switches, and ruggedized options are being released regularly it is important to understand that new generations of switches usually will not have immediate feature parody of the generation before. With this tool you are able to explore the difference between both models but also different generations of switches and what is currently supported before just picking the "latest and greatest".
 
-## Partner Opportunities
+## Relevant Tool Use Case
 
 For an example I would recommend using the 7280R3 and 7280R4 as a solid comparison where we can see, as of writing November 20th of 2026. These two options have a few various features that currently are supported on the R3 (older generation switch) and the R4 (newer generation).
 

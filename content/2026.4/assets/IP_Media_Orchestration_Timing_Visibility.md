@@ -6,7 +6,7 @@
 
 # Orchestration, Timing and Visibility for the IP Media Network
 
-*By Paul Mancuso*
+*By Ryan Morris and Paul Mancuso*
 
 *A value summary of how Arista EOS, Media Control Service, Precision Time Protocol (PTP), CloudVision and the IP Jackfield™ help partners deliver — and win — SMPTE ST 2110 networks that customers can see into and trust*
 
