@@ -6,10 +6,13 @@
 
 ## Highlights
 
-- Product updates and new features
-- Industry trends and analysis
-- Partner success stories
-- Upcoming events and webinars
+- AVA across CloudVision, campus, AGNI, NDR, and VeloCloud
+- AMD and Arista Ethernet fabrics for next-gen AI clusters
+- Open Rack V3 vs Open Rack Wide for AI factories
+- Local control-plane resilience when the cloud or WAN goes dark
+- EOS supported-features matrix and generational platform comparison
+- IP media orchestration, timing, and visibility
+- Upcoming events and training
 
 ---
 

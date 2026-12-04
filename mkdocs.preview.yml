@@ -27,7 +27,7 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
 
-docs_dir: content/2026.3
+docs_dir: content/2026.4
 
 nav:
   - Home: index.md
