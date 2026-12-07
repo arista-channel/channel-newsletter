@@ -45,5 +45,5 @@ jobs:
         env:
           PATH: .venv/bin:${{ env.PATH }}
         run: |
-          mike deploy --push --update-aliases 2026.3 latest
+          mike deploy --push --update-aliases 2026.4 latest
           mike set-default --push latest
