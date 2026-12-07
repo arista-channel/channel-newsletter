@@ -9,9 +9,9 @@
 
 ## 📰 Current Issue Overview
 
-**Issue**: Q1 2026 (March)  
+**Issue**: Q4 2026 (December)  
 **Publication Status**: Live  
-**Release Date**: March 11, 2026 (2nd week)  
+**Release Date**: December 2026 (2nd week)  
 **Version**: Latest  
 **Publishing Frequency**: Quarterly (every 3 months)
 
@@ -20,16 +20,16 @@
 ## 🎯 This Quarter's Focus
 
 ### Key Highlights
-- **Strategic Partnerships**: Arista and Palo Alto Networks AI security collaboration
-- **AI Infrastructure**: New platforms delivering breakthrough performance  
-- **Scale-Up Ethernet**: Revolutionary architecture for AI clusters
-- **Partner Success**: Featured success stories and achievements
-- **Upcoming Events**: AI networking forums and hands-on training
+- **AVA across the portfolio**: CloudVision, campus, AGNI, NDR, and VeloCloud
+- **AMD AI fabrics**: Validated Ethernet scale-out for Instinct and Helios
+- **Open Rack**: ORv3 vs Open Rack Wide for AI factory mechanicals
+- **Local control-plane resilience**: Keeping wired, wireless, security, and observability up when the WAN drops
+- **EOS supported-features matrix**: Comparing hardware generations before the "latest" SKU
+- **IP media**: Orchestration, PTP, and visibility for ST 2110
 
 ### Content Sections
-- ✅ **Product Updates** - Comprehensive workgroup releases and feature announcements
-- ✅ **Industry Spotlight** - Major Arista news stories with market analysis
-- ✅ **Upcoming Events** - Q1-Q2 training and forums
+- ✅ **Product Updates** - 6 technical deep-dive articles
+- ✅ **Upcoming Events** - ChannelsNOW Tech Forum and training sessions
 - ✅ **Contact Information** - Newsletter team and partner support
 
 ---
@@ -39,9 +39,9 @@
 | Metric | Value |
 |--------|-------|
 | **Total Sections** | 5 main sections |
-| **External Links** | 3 blog articles (new tab) |
-| **Upcoming Events** | 4 training sessions |
-| **Workgroup Updates** | 10 product categories |
+| **Technical Articles** | 6 deep-dive articles |
+| **Industry News** | — |
+| **Upcoming Events** | ChannelsNOW and ongoing training |
 | **Publishing Frequency** | Quarterly (every 3 months) |
 
 ---
@@ -49,7 +49,7 @@
 ## 🔗 Quick Navigation
 
 ### Direct Links
-- [📖 Read Full Issue](index.md) - Complete Q1 2026 newsletter
+- [📖 Read Full Issue](index.md) - Complete Q4 2026 newsletter
 - [📋 About Newsletter](about.md) - Mission and audience information
 - [📚 Archive](archive.md) - Previous newsletter editions
 
@@ -62,17 +62,18 @@
 
 ## 📅 Publication Timeline
 
-### Q1 2026 Issue (March)
-- **Content Creation**: March 1-8, 2026
-- **Review & Approval**: March 9-10, 2026  
-- **Publication Date**: March 11, 2026 (2nd week)
+### Q4 2026 Issue (December)
+- **Content Creation**: December 2026
+- **Review & Approval**: December 2026
+- **Publication Date**: December 2026 (2nd week)
 - **Distribution**: Email notifications sent
-- **Archive Status**: Permanently archived as Mar.2026
+- **Archive Status**: Permanently archived as 2026.4
 
 ### Next Issue Preview
-- **Q2 2026 (June)**: Scheduled for 2nd week of June 2026
-- **Focus Areas**: Q2 product releases, partner program updates, summer events
-- **Content Deadline**: June 8, 2026
+- **Q1 2027 (March)**: Scheduled for 2nd week of March 2027
+- **Version**: 2027.1
+- **Focus Areas**: Q1 product releases, partner program updates, spring events
+- **Content Deadline**: March 2027
 
 ---
 
@@ -81,72 +82,40 @@
 | Quarter | Month | Release Week | Status |
 |---------|-------|--------------|--------|
 | Q1 2026 | March | 2nd week | ✅ Published |
-| Q2 2026 | June | 2nd week | 📝 Planned |
-| Q3 2026 | September | 2nd week | 📝 Planned |
-| Q4 2026 | December | 2nd week | 📝 Planned |
+| Q2 2026 | June | 2nd week | ✅ Published |
+| Q3 2026 | September | 2nd week | ✅ Published |
+| Q4 2026 | December | 2nd week | ✅ Published |
 
 ---
 
-## 🎯 Reader Engagement
+## 🎯 Featured Technical Content
 
-### Feedback Received
-- Positive response to quarterly format
-- Request for more technical deep-dive content
-- Regional event coverage expansion
-- Mobile-friendly format improvements
+### Article 1: Arista AVA Across the Portfolio
+**Focus**: Where AVA runs and why multi-domain deployment compounds its value  
+**Key Topics**: CloudVision, CV-CUE, AGNI, NDR, VeloCloud ETM, NetDL
 
-### Upcoming Improvements
-- Enhanced mobile responsiveness
-- Interactive content elements
-- Video integration capabilities
-- Personalized content recommendations
+### Article 2: Powering Next-Gen AI Clusters with AMD
+**Focus**: Open Ethernet fabrics co-engineered by AMD and Arista  
+**Key Topics**: Front-end and scale-out, Helios / 1.6T, MRC and Ultra Ethernet, CloudVision for AI
 
----
+### Article 3: Open Rack for AI Factories
+**Focus**: What "OCP rack" actually means in an AI factory RFP  
+**Key Topics**: ORv3 vs Open Rack Wide, Meta vs Google implementations, ESUN vs mechanical specs
 
-## 📈 Performance Metrics
+### Article 4: Keep Your Customers Online
+**Focus**: Protected on-premises control plane when the WAN or cloud is unreachable  
+**Key Topics**: EOS local intelligence, distributed Wi-Fi, AGNI/NDR/MSS, packet broker and NetDL
 
-### Engagement Stats
-- **Newsletter Views**: Tracking via GitHub Pages analytics
-- **Link Clicks**: External blog article engagement
-- **Partner Portal Visits**: Referral traffic monitoring
-- **Event Registrations**: Training session sign-ups
+### Article 5: Supported Feature Matrix
+**Focus**: Using Arista's Supported Features tool to compare platforms and generations  
+**Key Topics**: Fixed-platform search, 7280R3 vs 7280R4 feature parody, partner enablement
 
-### Distribution Reach
-- **Channel Partners**: Direct email distribution
-- **End Customers**: Partner forwarding and web access
-- **Geographic Coverage**: Global Arista partner network
-- **Archive Access**: Historical issue browsing
-
----
-
-## 🔧 Technical Details
-
-### Platform Information
-- **Hosting**: GitHub Pages with Mike versioning
-- **Format**: Markdown with Material for MkDocs theme
-- **Version Control**: Git-based content management
-- **Deployment**: Automated via deployment scripts
-
-### Accessibility Features
-- **Mobile Responsive**: Optimized for all device sizes
-- **Search Enabled**: Full-text search across all issues
-- **Print Friendly**: Clean printing layout
-- **Screen Reader**: Semantic HTML structure
-
----
-
-## 🎉 Inaugural Quarterly Edition
-
-This is our **first quarterly newsletter**, transitioning from monthly to a more comprehensive quarterly format. Each edition will provide:
-
-- **Deeper Analysis**: More in-depth coverage of trends and technologies
-- **Comprehensive Updates**: Complete quarterly product and service updates
-- **Strategic Planning**: Quarterly roadmap and planning insights
-- **Enhanced Content**: Richer multimedia and interactive elements
+### Article 6: IP Media Orchestration, Timing and Visibility
+**Focus**: Third article in the M&E series — winning ST 2110 opportunities  
+**Key Topics**: MCS, PTP Boundary Clock, CloudVision, IP Jackfield, competitive discovery questions
 
 ---
 
 *This current issue page is automatically updated with each newsletter publication. For the latest information, visit the main newsletter at [index.md](index.md).*
 
 **Questions about this issue?** Contact us at [cse-newsletter@arista.com](mailto:cse-newsletter@arista.com)
-

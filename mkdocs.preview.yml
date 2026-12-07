@@ -1,0 +1,52 @@
+# Online team preview — deploys to GitHub Pages at /dev/ (does not replace /latest/).
+# Keep docs_dir in sync with mkdocs.dev.yml.
+#
+# Deploy: bash scripts/deploy-preview.sh
+# Or push to a content/* branch / run "Deploy Preview" in GitHub Actions.
+site_name: Engineers' Exchange
+site_url: https://arista-channel.github.io/channel-newsletter/dev/
+site_description: Engineers sharing with engineers - Quarterly technical newsletter for Arista channel partners
+site_author: Miguel Balagot
+
+theme:
+  name: material
+  custom_dir: docs/overrides
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+docs_dir: content/2026.4
+
+nav:
+  - Home: index.md
+  - Current Issue: current-issue.md
+  - Archive: archive.md
+  - About: about.md
+
+markdown_extensions:
+  - footnotes
+  - attr_list
+  - md_in_html
+
+plugins:
+  - search
+  - minify:
+      minify_html: true
+
+extra:
+  generator: false
+  version:
+    provider: mike
+    default: dev
