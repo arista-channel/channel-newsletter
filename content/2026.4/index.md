@@ -160,16 +160,6 @@ This is the third installment in our series on Arista's Media and Entertainment 
 
 ---
 
-**TAC Webinar Series**
-
-**Date**: Ongoing series
-
-**Location**: Zoom Online
-
-**Registration**: <a href="https://events.arista.com/tac-webinar-series" target="_blank">Register Here</a>
-
----
-
 ## 🎓 Arista Learning Tools
 
 ### Learning Resources
