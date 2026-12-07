@@ -8,9 +8,9 @@
 *By Laban Hickling, Sr. Systems Engineer*
 
 ### Authors Overview
-As AI workloads demand unprecedented compute scale, in this article we will reveal how organizations can break free from costly, proprietary infrastructure designs by adopting high-performance, open-standard Ethernet fabrics.
+AI workloads demand unprecedented compute scale, in this article we will reveal how organizations can break free from costly, proprietary infrastructure designs by adopting high-performance, open-standard Ethernet fabrics.
 
-Readers will explore production-proven best-of-breed network fabrics co-engineered by AMD and Arista that already power top-tier global supercomputers and hyperscalers with best-in-class optimized hardware, with the reliability of Arista EOS, and the comprehensive central management capability of Cloudvision.
+Readers will explore production-proven best-of-breed network fabrics co-engineered by AMD and Arista that already power top-tier global supercomputers and hyperscalers. These network fabrics utilize best-in-class optimized hardware, with the reliability of Arista EOS, and the comprehensive central management capability of Cloudvision.
 
 Ultimately, it provides an essential forward strategy for scaling modern infrastructure seamlessly from current GPU clusters into next-generation 1.6T and liquid-cooled rack-scale architectures without vendor lock-in.
 
